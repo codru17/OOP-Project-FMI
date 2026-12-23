@@ -111,7 +111,6 @@ void Game::resolveCollisions() {
             entity->setPosition(pos);
             entity->setVelocity(vel);
         }
-        // marginile ferestrei: entitatea dinamica nu are voie sa iasa pe stanga sau pe dreapta
         auto pos = entity->getPosition();
         auto vel = entity->getVelocity();
         float width = entity->getSize().x;

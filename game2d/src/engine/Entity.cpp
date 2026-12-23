@@ -26,4 +26,3 @@ void Entity::setPosition(sf::Vector2f position) {
 void Entity::setVelocity(sf::Vector2f velocity) {
     m_velocity = velocity;
 }
-

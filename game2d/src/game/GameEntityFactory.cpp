@@ -17,4 +17,3 @@ std::unique_ptr<Entity> GameEntityFactory::create(char symbol, sf::Vector2f posi
             throw LevelLoadError("simbol necunoscut");
     }
 }
-

@@ -308,3 +308,6 @@ Clasă abstractă, virtuale pure, polimorfism la rulare (vtable), `override`, de
 - Pattern-uri: Factory Method + interfata (dependency inversion: engine depinde de abstractie, nu de Platform/Player).
 - CMake: copierea assets/ e acum `add_custom_target(copy_assets ALL ...)` + `add_dependencies(game2d copy_assets)` -> se copiaza la fiecare build.
 - Greseli: guard CLion cu clasa dupa #endif; lista de init fara corp; antet clasa amestecat cu constructorul; TILE*TILE in loc de Vector2f{TILE,TILE}; TITLE_SIZE; getline(path,...) in loc de stream; `line.back()` fara comparatie / cu `!=` (stergea ultima coloana).
+
+## Decizie 2026-12-15
+- La cererea utilizatorului au fost scoase TOATE comentariile din cod (.h, .cpp, CMakeLists.txt). Regula "comentariu pe fiecare camp" nu mai se aplica; explicatiile raman in docs/ si in documentele Claude.

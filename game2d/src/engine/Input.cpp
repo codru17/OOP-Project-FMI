@@ -1,6 +1,5 @@
 #include "engine/Input.h"
 
-
 bool Input::isValid(sf::Keyboard::Key key) {
     return key != sf::Keyboard::Key::Unknown && KEY_COUNT > static_cast<std::size_t>(key);
 }
@@ -49,5 +48,3 @@ void Input::handleEvent(const sf::Event& event) {
         m_current.fill(false);
     }
 }
-
-

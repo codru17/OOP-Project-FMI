@@ -11,5 +11,5 @@ public:
     bool isSolid() const override {return true;} 
 
 private:
-    sf::RectangleShape m_shape; // dreptunghiul desenat pe ecran (pozitia si marimea copiate din Entity la constructie)
+    sf::RectangleShape m_shape;
 };
